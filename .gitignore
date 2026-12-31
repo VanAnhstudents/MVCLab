@@ -1,0 +1,86 @@
+## Build & cache outputs
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+publish/
+artifacts/
+*.nupkg
+*.snupkg
+*.dbmdl
+*.jfm
+*.pfx
+*.publishsettings
+*.pubxml
+*.azurePubxml
+*.publishproj
+*.user
+*.userosscache
+*.sln.docstates
+*.suo
+*.rsuser
+*.userprefs
+*.cache
+*.log
+*.logs/
+*.orig
+*.rej
+*.bak
+*.tmp
+*.temp
+*.pidb
+*.svclog
+*.scc
+
+## Visual Studio & IDEs
+.vs/
+.vscode/
+.idea/
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+.JustCode
+*.ncrunch*
+.*crunch*.local.xml
+nCrunchTemp_*
+$tf/
+
+## ASP.NET Core / Web / Frontend
+wwwroot/lib/
+node_modules/
+*.bundle.js
+*.bundle.js.map
+ScaffoldingReadMe.txt
+client-archive/
+
+## Secrets & local config (giữ appsettings.json, bỏ qua file chứa secret)
+appsettings.*.Development.json
+!appsettings.Development.json
+secrets.json
+*.env
+.env.*
+!.env.example
+
+## Database & local storage
+*.mdf
+*.ldf
+*.ndf
+*.sqlite
+*.sqlite3
+*.db-shm
+*.db-wal
+
+## Test & coverage results
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+TestResults/
+coverage*.xml
+*.coverage
+*.coveragexml
+BenchmarkDotNet.Artifacts/
+
+## OS files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
